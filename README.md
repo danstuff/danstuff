@@ -1,9 +1,16 @@
 ## Hello! :turtle:
 
-Welcome to my GitHub! 
+I'm Dan, a designer and engineer with a background in tools development and system optimization. I like building things from scratch to see how they work.
 
-I'm a programmer/maker with a background in tools development and system optimization. There's a smattering of different projects on here:
- - I have some useful utilities like a [minimal CMake template](https://github.com/danstuff/cmake-starter) and a simple program for [embedding images into C/C++ code.](https://github.com/danstuff/bmp2c)  
- - You can also check out [my website](https://yostlabs.net) which has live demos and more of my creative work.
+**Useful bits**
+- [cmake-starter](https://github.com/danstuff/cmake-starter): a minimal CMake template for C apps
+- [bmp2c](https://github.com/danstuff/bmp2c): embeds images into C/C++ code
+- [compile-time-crc32](https://github.com/danstuff/compile-time-crc32): hashes strings at compile time in C
+- [rolling-variance-formula](https://github.com/danstuff/rolling-variance-formula): efficient rolling variance, explained without calculus
 
-I'm currently working on my website and a web component testing framework. Don't hesitate to reach out if you have any questions about my work or if you'd like to collaborate! 
+**Experiments**
+- [neuroscapes](https://github.com/danstuff/neuroscapes): feed-forward neural networks in from-scratch C++
+- [YostOS](https://github.com/danstuff/YostOS): a browser-based OS written in TypeScript
+- [LatLock](https://github.com/danstuff/LatLock): a quantum-resistant safe built on NTRU, in Java
+
+You can find my other links on [Linktree](https://linktr.ee/danyost23). Questions and collaborations are always welcome!
